@@ -1,0 +1,57 @@
+family,variant,method,mean,std
+Gemma~3 (27B),base,direct,84.17,19.4
+Gemma~3 (27B),base,meta,73.17,18.7
+Gemma~3 (27B),base,native_prompt,86.21,18.1
+Gemma~3 (27B),base,prompt,85.77,19.3
+Gemma~3 (27B),PT,direct,79.46,18.9
+Gemma~3 (27B),PT,meta,74.02,17.9
+Gemma~3 (27B),PT,native_prompt,81.63,17.5
+Gemma~3 (27B),PT,prompt,79.69,17.1
+Gemma~4 (31B),base,direct,85.56,19.1
+Gemma~4 (31B),base,meta,84.38,16.1
+Gemma~4 (31B),base,native_prompt,88.36,16.9
+Gemma~4 (31B),base,prompt,88.13,17.9
+Gemma~4 (31B),PT,direct,76.09,17.2
+Gemma~4 (31B),PT,meta,82.33,18.1
+Gemma~4 (31B),PT,native_prompt,78.06,16.9
+Gemma~4 (31B),PT,prompt,79.77,17.0
+Llama~3 (8B),base,direct,80.88,18.4
+Llama~3 (8B),base,meta,54.51,9.9
+Llama~3 (8B),base,native_prompt,83.24,19.2
+Llama~3 (8B),base,prompt,82.74,18.7
+Llama~3 (8B),PT,direct,79.19,18.1
+Llama~3 (8B),PT,meta,57.31,11.6
+Llama~3 (8B),PT,native_prompt,82.07,18.8
+Llama~3 (8B),PT,prompt,81.39,19.0
+Qwen~3 (30B),base,direct,80.37,19.1
+Qwen~3 (30B),base,meta,71.4,17.6
+Qwen~3 (30B),base,native_prompt,82.56,19.3
+Qwen~3 (30B),base,prompt,81.73,19.5
+Qwen~3 (30B),PT,direct,78.14,18.6
+Qwen~3 (30B),PT,meta,68.67,17.1
+Qwen~3 (30B),PT,native_prompt,80.36,18.7
+Qwen~3 (30B),PT,prompt,79.8,19.4
+Qwen~3.5 (35B),base,direct,83.45,19.0
+Qwen~3.5 (35B),base,meta,81.91,17.9
+Qwen~3.5 (35B),base,native_prompt,85.47,18.8
+Qwen~3.5 (35B),base,prompt,85.56,19.0
+Qwen~3.5 (35B),PT,direct,82.44,18.6
+Qwen~3.5 (35B),PT,meta,80.48,18.2
+Qwen~3.5 (35B),PT,native_prompt,84.89,17.8
+Qwen~3.5 (35B),PT,prompt,84.59,19.1
+TinyAya (3.35B),base,direct,76.68,19.3
+TinyAya (3.35B),base,meta,55.01,10.0
+TinyAya (3.35B),base,native_prompt,78.06,20.4
+TinyAya (3.35B),base,prompt,77.51,21.2
+TinyAya (3.35B),PT,direct,74.61,18.2
+TinyAya (3.35B),PT,meta,54.77,11.0
+TinyAya (3.35B),PT,native_prompt,76.65,18.7
+TinyAya (3.35B),PT,prompt,75.52,19.8
+\textit{Average},base,direct,81.85,
+\textit{Average},base,meta,70.06,
+\textit{Average},base,native_prompt,83.98,
+\textit{Average},base,prompt,83.57,
+\textit{Average},PT,direct,78.32,
+\textit{Average},PT,meta,69.6,
+\textit{Average},PT,native_prompt,80.61,
+\textit{Average},PT,prompt,80.13,

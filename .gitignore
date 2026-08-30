@@ -1,0 +1,26 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+
+# large outputs (keep aggregate_summary.csv, ignore raw + per-sample files)
+results/**/samples_summary.parquet
+results/**/*.json
+results/**/*.jsonl
+logs/
+nohup.out
+
+# the paper itself is not distributed here
+*.tex
+*.pdf
+*.bbl
+*.bib
+*.sty
+/paper/
+
+# output of scripts/paper/verify_all.py
+scripts/paper/.verify_figures/

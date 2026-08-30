@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+lm-eval
+pandas
+pyarrow
+pycountry
+pyyaml
+tqdm
+bitsandbytes  # optional: only for --quantization 4bit/8bit

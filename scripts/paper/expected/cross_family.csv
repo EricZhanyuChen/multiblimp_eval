@@ -1,0 +1,7 @@
+family,norm_tax,gap
+tinyaya,1.4,0.198
+llama,6.2,0.219
+gemma3,14.9,0.054
+qwen3,5.8,0.095
+gemma4,30.9,-0.062
+qwen35,4.9,0.02
